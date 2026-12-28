@@ -1,4 +1,4 @@
-# 🎮 Terminal Fight
+# 🎮 Terminal Fight (Na reta final do desenvolvimento)
 
 **Um jogo independente de luta por turnos, desenvolvido como projeto de aprendizado e portfólio.**
 
@@ -55,7 +55,7 @@ Confira algumas imagens e momentos da gameplay:
 
 ## 💻 Como jogar
 
-Atualmente, o Terminal Fight está disponível para **Windows** por meio de um instalador executável (`.exe`).
+Em breve, o Terminal Fight estará disponível para **Windows** por meio de um instalador executável (`.exe`).
 
 1. Acesse a aba [Releases](../../releases) deste repositório.
 2. Baixe o instalador mais recente do Terminal Fight.
