@@ -36,6 +36,9 @@ Confira algumas imagens e momentos da gameplay:
 ![Tela dos cenários](./assets/TelaCenarios.png)
 
 
+https://github.com/user-attachments/assets/5e667337-b405-453d-a2fc-fc06e7fa854c
+
+
 ## 🛠️ Tecnologias e ferramentas utilizadas
 
 **Desenvolvimento:**
