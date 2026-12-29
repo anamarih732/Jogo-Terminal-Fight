@@ -1,4 +1,4 @@
-# 🎮 Terminal Fight (Na reta final do desenvolvimento)
+# 🎮 Terminal Fight
 
 **Um jogo independente de luta por turnos, desenvolvido como projeto de aprendizado e portfólio.**
 
@@ -10,7 +10,7 @@ O **Terminal Fight** é um jogo independente idealizado e desenvolvido por mim d
 
 O projeto foi criado com o objetivo de colocar em prática conhecimentos de desenvolvimento de software, explorando a integração entre frontend e backend, persistência de dados, lógica de programação e desenvolvimento de aplicações desktop.
 
-Durante o desenvolvimento, utilizei ferramentas de inteligência artificial como apoio à programação e à produção de recursos artísticos e sonoros, incluindo personagens, cenários, músicas e efeitos sonoros, sempre seguindo minhas ideias e direção criativa.
+Durante o desenvolvimento, utilizei ferramentas de inteligência artificial como apoio à programação e à produção de recursos artísticos e sonoros, incluindo personagens, cenários e músicas, sempre seguindo minhas ideias e direção criativa.
 
 ## ⚔️ Sobre a gameplay
 
@@ -50,15 +50,16 @@ https://github.com/user-attachments/assets/5e667337-b405-453d-a2fc-fc06e7fa854c
 
 **Bibliotecas e recursos:**
 - Lucide — biblioteca de ícones.
+- Pixabay — site de efeitos sonoros.
 
 **Inteligência artificial:**
 - ChatGPT — apoio ao desenvolvimento e programação.
-- Google Gemini — apoio à programação e criação de personagens, cenários, músicas e efeitos sonoros.
+- Google Gemini — apoio à programação e criação de personagens, cenários e músicas.
 - Claude Sonnet — apoio ao desenvolvimento e programação.
 
 ## 💻 Como jogar
 
-Em breve, o Terminal Fight estará disponível para **Windows** por meio de um instalador executável (`.exe`).
+O Terminal Fight está disponível para **Windows** por meio de um instalador executável (`.exe`).
 
 1. Acesse a aba [Releases](../../releases) deste repositório.
 2. Baixe o instalador mais recente do Terminal Fight.
